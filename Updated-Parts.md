@@ -2,4 +2,4 @@ A few of the parts on the Gigabot could use some fixes. In the process of rebuil
 
 * X and Y Motor Mounts
 * X and Y Limit Switches
-* XY Upright
+* [XY Upright](XY-Upright)
