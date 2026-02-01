@@ -18,6 +18,11 @@ There is an LED on the board that turns on when the endstop is triggered.
 
 There are two 3D printed parts required per motor.
 
+| Part  | Image |
+| ------------- | ------------- |
+| Motor mount [stl](https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/Motor%20Mount%20-%20Modified.STL),[step](https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/Motor%20Mount%20-%20Modified.STEP),[Solidworks](https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/Motor%20Mount%20-%20Modified.SLDPRT) | <img height="100" alt="image" src="https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/Motor_mount_cad.jpg"/> |
+| Endstop mount [stl](https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/XY%20Optical%20Endstop%20Mount.STL),[step](https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/XY%20Optical%20Endstop%20Mount.STEP),[Solidworks](https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/XY%20Optical%20Endstop%20Mount.SLDPRT) | <img height="100" alt="image" src="https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/Endstop_mount_cad.jpg"/> |
+
 In addition to the 3D printed parts, you will need the PCB and some hardware.
 
 | Part  | Image | Quantity | Note |
