@@ -29,12 +29,14 @@ Note: you can skip buying the M3x60mm screws and instead cut down two of the M3x
 A general set of steps to replace the upright is shown below.
 
 ### Remove the old upright.
-1. Removed the M3 Screws holding the cable chain to the upright. Keep these around, we will reuse them.
-1. Unplug the motor and limit switch.
-1. Remove the two screws holding the old bracket at the bridge rail and remove the old bracket. These will not be reused.
+1. Remove the M3 Screws holding the cable chain to the upright. Keep these around, we will reuse them.
+1. Unplug the motor and limit switch. Move the wires out of the way of the upright. Depending on how they are routed, you will probably need to pull them up into the drag chain.
+1. Remove the two screws holding the old bracket at the bridge rail and remove the old bracket. These screws will not be reused.
 
 ### Prepare the new upright
-1. Print the new upright, install the 5 heat set inserts into the holes as shown.
+1. Print the new upright. [stl](https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/GB3%2B%20XY%20Upright%20-%20Modified.STL) [step](https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/GB3%2B%20XY%20Upright%20-%20Modified.STEP) [solidworks](https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/GB3%2B%20XY%20Upright%20-%20Modified.SLDPRT). The part should be printable without support as long as your printer is okay at bridging. I used PLA for this part, but if you intend to print high temperature stuff, you might want to use ABS.
+
+1. install the 5 heat set inserts into the holes as shown.
 
    [<img height="200" alt="image" src="https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/Install_heatset.jpg"/>](https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/Install_heatset.jpg)
 
@@ -47,7 +49,10 @@ A general set of steps to replace the upright is shown below.
 
    [<img height="200" alt="image" src="https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/Remove_XY_motor_screws.jpg"/>](https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/Remove_XY_motor_screws.jpg)
 
-1. You may have a better time reattaching the wires at this step. As long as you have a bit of slack in the wires so that they don't get in the way too much.
+1. You may have a better time reattaching the wires at this step. As long as you have a bit of slack in the wires so that they don't get in the way too much. Push the wires through the bottom of the drag chain in the fourth hole from the end. The wires then go through the hole on the upright part.
+
+   [<img height="200" alt="image" src="https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/Wire_routing.jpg"/>](https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/Wire_routing.jpg)
+
 1. Loosely install the motor top mount. Place the motor top mount on the top of the motor. Insert the four M3 SHCS into the four holes in the mount. The longer screws should go on the taller part of the mount. Start threading them into the motor, but don't tighten them yet. In my case, I used a washer and lock washer on the two shorter screws because they ended up a tiny bit too long and bottomed out. If the screws go all the way in without the washers, they are not needed.
 
    [<img height="200" alt="image" src="https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/Install_motor_mount.jpg"/>](https://github.com/ilikecake/Gigabot3-Mods/blob/main/XY%20Upright/Install_motor_mount.jpg)
