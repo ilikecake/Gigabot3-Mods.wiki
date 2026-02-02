@@ -59,6 +59,8 @@ The basic steps to install the new endstops is given below.
 
 1. Assemble the PCBs. I suggest soldering everything to the board except IC1 (the optical sensor) and X1 (the connector) first. Make sure that the solder joints are good and everything is aligned right before you install IC1 and X1. Once those two large components are installed, you will have a hard time getting access to rework anything else.
 
+   [<img height="230" alt="image" src="https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/PCB_front.jpg" />](https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/PCB_front.jpg) [<img height="200" alt="image" src="https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/PCB_back.jpg" />](https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/PCB_back.jpg)
+
    [<img height="200" alt="image" src="https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/Optical_endstops_assembled.jpg" />](https://github.com/ilikecake/Gigabot3-Mods/blob/main/Optical%20Endstop/Optical_endstops_assembled.jpg)
 
 1. Print the motor mounts and endstop mounts.
